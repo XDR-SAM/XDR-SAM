@@ -1,34 +1,6 @@
 {
-  "updated": "2026-11-28 19:59 UTC",
+  "updated": "2026-11-29 07:23 UTC",
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 2
-    },
-    {
-      "date": "2025-11-24",
-      "count": 4
-    },
-    {
-      "date": "2025-11-25",
-      "count": 8
-    },
-    {
-      "date": "2025-11-26",
-      "count": 6
-    },
-    {
-      "date": "2025-11-27",
-      "count": 12
-    },
-    {
-      "date": "2025-11-28",
-      "count": 2
-    },
-    {
-      "date": "2025-11-29",
-      "count": 6
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1484,10 +1456,14 @@
     {
       "date": "2026-11-28",
       "count": 5
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
     }
   ],
   "commits": 483,
-  "contributions": 1468,
+  "contributions": 1428,
   "current_streak": 5,
   "longest_streak": 26,
   "public_repos": 131,
