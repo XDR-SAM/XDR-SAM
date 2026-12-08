@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 08:03 UTC",
+  "updated": "2026-12-08 01:57 UTC",
   "days": [
     {
       "date": "2025-12-07",
@@ -199,7 +199,7 @@
     },
     {
       "date": "2026-01-25",
-      "count": 2
+      "count": 1
     },
     {
       "date": "2026-01-26",
@@ -247,7 +247,7 @@
     },
     {
       "date": "2026-02-06",
-      "count": 2
+      "count": 1
     },
     {
       "date": "2026-02-07",
@@ -1463,18 +1463,23 @@
     },
     {
       "date": "2026-12-07",
+      "count": 13
+    },
+    {
+      "date": "2026-12-08",
       "count": 0
     }
   ],
-  "commits": 435,
-  "contributions": 1424,
-  "current_streak": 6,
+  "commits": 445,
+  "contributions": 1435,
+  "current_streak": 7,
   "longest_streak": 26,
-  "public_repos": 131,
+  "public_repos": 132,
   "stars": 6,
   "language_sample": 30,
   "languages": {
-    "HTML": 119127706,
+    "Go": 156573,
+    "HTML": 119005238,
     "Python": 669781,
     "JavaScript": 1106025,
     "Batchfile": 86,
@@ -1486,7 +1491,6 @@
     "Dockerfile": 7888,
     "PLpgSQL": 26651,
     "Jupyter Notebook": 377535,
-    "Go": 145909,
     "Nix": 26897,
     "Just": 661,
     "Liquid": 2140807,
@@ -1494,6 +1498,13 @@
     "Mermaid": 965
   },
   "projects": [
+    {
+      "name": "makezaa-freehand-windows-helper",
+      "url": "https://github.com/XDR-SAM/makezaa-freehand-windows-helper",
+      "description": "Independent open-source Makezaa Lab setup helper for running Microsoft FreeHand in Ubuntu on WSL2.",
+      "language": "Go",
+      "pushed": "2026-12-07"
+    },
     {
       "name": "world-wide-services",
       "url": "https://github.com/XDR-SAM/world-wide-services",
@@ -1528,13 +1539,6 @@
       "description": "Groovy Shisha lounge demo \u2014 Makeza X Octatech",
       "language": "HTML",
       "pushed": "2026-11-20"
-    },
-    {
-      "name": "soil-salinity-ml-research",
-      "url": "https://github.com/XDR-SAM/soil-salinity-ml-research",
-      "description": "Reproducible spatial and cross-year soil electrical conductivity benchmark for coastal Bangladesh",
-      "language": "Python",
-      "pushed": "2026-11-12"
     }
   ]
 }
