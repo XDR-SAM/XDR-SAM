@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 18:20 UTC",
+  "updated": "2026-12-09 11:17 UTC",
   "days": [
     {
       "date": "2025-12-07",
@@ -1468,29 +1468,33 @@
     {
       "date": "2026-12-08",
       "count": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 1
     }
   ],
-  "commits": 445,
-  "contributions": 1435,
-  "current_streak": 7,
+  "commits": 446,
+  "contributions": 1436,
+  "current_streak": 1,
   "longest_streak": 26,
   "public_repos": 132,
   "stars": 6,
   "language_sample": 30,
   "languages": {
-    "Go": 156573,
     "HTML": 119005238,
-    "Python": 669781,
+    "Python": 951291,
+    "Jupyter Notebook": 377535,
+    "Shell": 31442,
+    "PowerShell": 3795,
+    "Batchfile": 511,
+    "Go": 156573,
     "JavaScript": 1106025,
-    "Batchfile": 86,
     "CSS": 1311807,
     "TeX": 39078,
-    "PowerShell": 315,
-    "Shell": 24832,
     "TypeScript": 2653533,
     "Dockerfile": 7888,
     "PLpgSQL": 26651,
-    "Jupyter Notebook": 377535,
     "Nix": 26897,
     "Just": 661,
     "Liquid": 2140807,
@@ -1498,6 +1502,13 @@
     "Mermaid": 965
   },
   "projects": [
+    {
+      "name": "Typed-decision-reliability-Research-Study",
+      "url": "https://github.com/XDR-SAM/Typed-decision-reliability-Research-Study",
+      "description": null,
+      "language": "HTML",
+      "pushed": "2026-12-08"
+    },
     {
       "name": "makezaa-freehand-windows-helper",
       "url": "https://github.com/XDR-SAM/makezaa-freehand-windows-helper",
@@ -1532,13 +1543,6 @@
       "description": null,
       "language": "HTML",
       "pushed": "2026-11-21"
-    },
-    {
-      "name": "groovy-shisha-demo",
-      "url": "https://github.com/XDR-SAM/groovy-shisha-demo",
-      "description": "Groovy Shisha lounge demo \u2014 Makeza X Octatech",
-      "language": "HTML",
-      "pushed": "2026-11-20"
     }
   ]
 }
